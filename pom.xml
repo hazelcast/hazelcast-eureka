@@ -240,7 +240,7 @@
             <groupId>com.hazelcast</groupId>
             <artifactId>hazelcast</artifactId>
             <version>${hazelcast.version}</version>
-            <classifier>tests</classifier>
+            <type>test-jar</type>
             <scope>test</scope>
         </dependency>
         <dependency>
@@ -377,7 +377,7 @@
                     <artifactId>hazelcast</artifactId>
                     <scope>test</scope>
                     <version>${hazelcast.version}</version>
-                    <classifier>tests</classifier>
+                    <type>test-jar</type>
                 </dependency>
             </dependencies>
             <build>
